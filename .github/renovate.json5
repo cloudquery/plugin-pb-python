@@ -1,3 +1,10 @@
 {
   extends: ["github>cloudquery/.github//.github/renovate-python-default.json5"],
+  packageRules: [
+    {
+      matchManagers: ["github-actions"],
+      matchDepNames: ["python"],
+      enabled: false,
+    },
+  ],
 }
